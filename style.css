@@ -1,0 +1,49 @@
+.container{
+    height:700px;
+    width:700px;
+    border:2px solid black;
+    display:flex;
+    margin:auto;
+}
+img{
+    height:700px;
+    width:450px; 
+    opacity:0.9;
+}
+.regform{
+    height:700px;
+    width:250px;
+    padding-left: 40px;
+    background-color: rgba(170, 233, 238, 0.534);
+}
+h1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 45px;
+    font-style: italic;
+    text-shadow: 2px 2px 2px black;
+}
+#s,#i,#g,#n,#u,#p{
+ color: aqua;
+}
+.btn{
+    margin-top:25px;
+    display:flex;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration:none;
+    color:black;
+    font-weight:bolder;
+}
+
+#btn1{
+    height:30px;
+    width:100px;
+    background:rgba(255, 196, 216, 0.966);
+    border:2px solid white;
+    border-radius:50px;
+}
+#btn2{
+    padding-top:5px;
+    padding-top:5px;
+}
